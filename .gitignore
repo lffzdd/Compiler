@@ -39,3 +39,5 @@ Thumbs.db
 # Debug files
 *.pdb
 *.ilk
+node_modules/
+package-lock.json
